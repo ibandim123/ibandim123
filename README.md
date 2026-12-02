@@ -1,14 +1,13 @@
 ## Hi, I am Isaac Bandim! Developer and IT Analyst. 
 <hr>
  <p>
-  Generalist Software Developer experienced with widely used tools and programming languages. I use GitHub for personal projects, test implementations, experimenting with new technologies, and occasionally contributing to the community.
+  Software Developer experienced with widely used tools and programming languages. I use GitHub for personal projects, test implementations, experimenting with new technologies, and occasionally contributing to the community.
  </p>
  <ul>
    <h4>Technologies, Tools and Languages</h4>
-  <li>Languages: <code>Javascript/Typescript</code>, <code>Java</code>, <code>C/C++</code>,<code>Python</code> </li>
-  <li>Frameworks and Libraries experience: Angular </li>
-  <li>tools: Sass (CSS pre-compiler), Docker...</li>
-  <li>Technologies Application: Web System Technology, Desktop, Mobile, IoT and Robotics</li>
+  <li>Languages: <code>Javascript/Typescript</code>, <code>Java</code>,<code>Python</code> </li>
+  <li>Frameworks and Libraries experience: Angular (Typescript), Spring Boot (Java) </li>
+  <li>Technologies Application: Web System Technology, IoT and Robotics</li>
   <li>Studying: AI, IoT ( Microchip series, ESP32 series, Arduino Series), Robotics </li>
   
  </ul>
