@@ -5,7 +5,7 @@
  </p>
  <ul>
    <h4>Technologies, Tools and Languages</h4>
-  <li>Languages: <code>Javascript/Typescript</code>, <code>Java</code>,<code>Python</code> </li>
+  <li>Languages: <code>Javascript/Typescript</code>, <code>Java</code>,<code>Python</code> ( MicroPython for Microcontrollers ) </li>
   <li>Frameworks and Libraries experience: Angular (Typescript), Spring Boot (Java) </li>
   <li>Technologies Application: Web System Technology, IoT and Robotics</li>
   <li>Studying: AI, IoT ( Microchip series, ESP32 series, Arduino Series), Robotics </li>
